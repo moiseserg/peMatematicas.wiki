@@ -32,5 +32,15 @@ $ ./tabla
 * Lea un número entero N (0 &lt; N &lt; 1000).  Utilizando operadores a nivel de bits muestre el valor en binario. Use el siguiente ejemplo como referencia para el formato de salida:
 
 ```
-x
+$ ./OperadoresBits 
+127
+0 0 0 0 1 1 1 1 1 1 1
+
+$ ./OperadoresBits 
+39
+0 0 0 0 0 1 0 0 1 1 1
+
+$ ./OperadoresBits 
+498
+0 0 1 1 1 1 1 0 0 1 0
 ```
