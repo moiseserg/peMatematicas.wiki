@@ -1,6 +1,6 @@
 # Lista de ejercicios - Para estos ejercicios no deberá usar estructuras de repetición.
 
-* Escribir un programa que muestre la tabla de multiplicar de cualquier número entero n ingresado. Es importante que los números aparezcan alineados.
+* **P01.** Escribir un programa que muestre la tabla de multiplicar de cualquier número entero n ingresado. Es importante que los números aparezcan alineados.
 
 ```
 $ ./tabla 
@@ -29,7 +29,7 @@ $ ./tabla
  10 x   9 =  90
 ```
 
-* Lea un número entero N (0 &lt; N &lt; 1000).  Utilizando operadores a nivel de bits muestre el valor en binario. Use el siguiente ejemplo como referencia para el formato de salida:
+* **P02.** Lea un número entero N (0 &lt; N &lt; 1000).  Utilizando operadores a nivel de bits muestre el valor en binario. Use el siguiente ejemplo como referencia para el formato de salida:
 
 ```
 $ ./OperadoresBits 
@@ -44,3 +44,4 @@ $ ./OperadoresBits
 498
 0 0 1 1 1 1 1 0 0 1 0
 ```
+
