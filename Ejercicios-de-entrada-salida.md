@@ -1,4 +1,4 @@
-== Ejercicios ==
+# Lista de ejercicios - Para estos ejercicios no deberá usar estructuras de repetición.
 
 * Escribir un programa que muestre la tabla de multiplicar de cualquier número entero n ingresado. Es importante que los números aparezcan alineados.
 
@@ -27,4 +27,10 @@ $ ./tabla
   8 x   9 =  72
   9 x   9 =  81
  10 x   9 =  90
+```
+
+* Lea un número entero N (0 &lt; N &lt; 1000).  Utilizando operadores a nivel de bits muestre el valor en binario. Use el siguiente ejemplo como referencia para el formato de salida:
+
+```
+x
 ```
