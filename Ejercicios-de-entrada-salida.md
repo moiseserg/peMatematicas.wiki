@@ -71,22 +71,43 @@ $ ./numeroHexa
 0xabc123
 0 0 a b c 1 2 3
 
+$ ./numeroHexa
 0x12de
 0 0 0 0 1 2 d e 
 ```
 
 
-* **P05.** Escriba un programa que lea un caracter. Deberá imprimir el caracter en la siguiente línea y su valor numérico correspondiente en código ASCII.
+* **P05.** Escriba un programa que lea un caracter. Deberá imprimir el caracter en la siguiente línea y su valor numérico correspondiente en código ASCII y en hexadecimal. Vea los ejemplos para mayor detalle.
 ```
 $ ./ascii
 a
-a 97
+Caracter       a
+ASCII         97
+Hexadecimal   61
+
+$ ./ascii
+z
+Caracter       z
+ASCII        122
+Hexadecimal   7a
 
 $ ./ascii
 @
-@ 64
+Caracter       @
+ASCII         64
+Hexadecimal   40
 ```
 
 
-* **P06.** Escriba un programa que lea 3 valores enteros positivos correspondientes a los lados de un triángulo. deberá calcular e imprimir el área del triángulo.
+* **P06.** Escriba un programa que lea 3 valores enteros positivos correspondientes a los lados de un triángulo. deberá calcular e imprimir el área del triángulo. Suponga que los lados siempre son válidos.
+
+![area triangulo ](https://github.com/moiseserg/peUTM/blob/master/images/areaTriangulo.png)
+
+
+```
+$ ./area
+
+```
+
+
 
