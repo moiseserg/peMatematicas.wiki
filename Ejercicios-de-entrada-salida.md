@@ -99,7 +99,7 @@ Hexadecimal   40
 ```
 
 
-* **P06.** Escriba un programa que lea 3 valores enteros positivos correspondientes a los lados de un triángulo. deberá calcular e imprimir el área del triángulo. Suponga que los lados siempre son válidos.
+* **P06.** Escriba un programa que lea 3 valores reales positivos correspondientes a los lados de un triángulo. deberá calcular e imprimir el área del triángulo. Suponga que los lados siempre son válidos. Use el tipo de dato **double**.
 
 ![area triangulo ](https://github.com/moiseserg/peUTM/blob/master/images/areaTriangulo.png)
 
@@ -134,3 +134,10 @@ Area  :     0.4330
 
 
 
+* **P08.** Escriba un programa que lea 3 valores reales (**a**, **b**, **c**)correspondientes a los coeficientes de la ecuación ** ax<sup>2</sup> + bx + c **. Suponga únicamente casos en que las raíces son reales y diferentes. Muestre los valores de las raíces. Considere en el siguiente formato:
+
+
+
+```
+Raíz 1: 
+```
