@@ -105,8 +105,31 @@ Hexadecimal   40
 
 
 ```
-$ ./area
+$ ./areaTriang 
+8 10 6
+Lado 1:     8.0000
+Lado 2:    10.0000
+Lado 3:     6.0000
 
+Area  :    24.0000
+
+$ ./areaTriang 
+15 
+12 
+20
+Lado 1:    15.0000
+Lado 2:    12.0000
+Lado 3:    20.0000
+
+Area  :    89.6657
+
+$ ./areaTriang 
+1   1  1
+Lado 1:     1.0000
+Lado 2:     1.0000
+Lado 3:     1.0000
+
+Area  :     0.4330
 ```
 
 
