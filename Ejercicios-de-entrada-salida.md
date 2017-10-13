@@ -74,3 +74,19 @@ $ ./numeroHexa
 0x12de
 0 0 0 0 1 2 d e 
 ```
+
+
+* **P05.** Escriba un programa que lea un caracter. Deberá imprimir el caracter en la siguiente línea y su valor numérico correspondiente en código ASCII.
+```
+$ ./ascii
+a
+a 97
+
+$ ./ascii
+@
+@ 64
+```
+
+
+* **P06.** Escriba un programa que lea 3 valores enteros positivos correspondientes a los lados de un triángulo. deberá calcular e imprimir el área del triángulo.
+
