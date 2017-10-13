@@ -152,6 +152,18 @@ Raíz 2: -3.7122
 * **P07.** Suponga dos puntos sobre un plano cartesiano. Calcule la distancia entre dos puntos, dados como datos de entrada las coordenadas de los puntos en valores reales. Use tipo de dato **double** para todas las operaciones.
 
 ```
+$ ./distancia
+(0,1) 
+(1,0)
+Punto 1: (    0.0000,     1.0000)
+Punto 2: (    1.0000,     0.0000)
+Distancia: 1.4142
 
-k
+$ ./distancia
+(125.66, 966.33)
+(12.33, -9633.9)
+Punto 1: (  125.6600,   966.3300)
+Punto 2: (   12.3300, -9633.9000)
+Distancia: 10600.8358
+
 ```
