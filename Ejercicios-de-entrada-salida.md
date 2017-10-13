@@ -149,7 +149,7 @@ Raíz 2: -3.7122
 ```
 
 
-* **P07.** Suponga dos puntos sobre un plano cartesiano. Calcule la distancia entre dos puntos, dados como datos de entrada las coordenadas de los puntos en valores reales. Use tipo de dato **double** para todas las operaciones.
+* **P08.** Suponga dos puntos sobre un plano cartesiano. Calcule la distancia entre dos puntos, dados como datos de entrada las coordenadas de los puntos en valores reales. Use tipo de dato **double** para todas las operaciones.
 
 ```
 $ ./distancia
