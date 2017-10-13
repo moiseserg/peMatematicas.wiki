@@ -134,10 +134,24 @@ Area  :     0.4330
 
 
 
-* **P08.** Escriba un programa que lea 3 valores reales (**a**, **b**, **c**)correspondientes a los coeficientes de la ecuación ** ax<sup>2</sup> + bx + c **. Suponga únicamente casos en que las raíces son reales y diferentes. Muestre los valores de las raíces. Considere en el siguiente formato:
-
-
+* **P07.** Escriba un programa que lea 3 valores reales (**a**, **b**, **c**)correspondientes a los coeficientes de la ecuación ** ax<sup>2</sup> + bx + c **. Suponga únicamente casos en que las raíces son reales y diferentes. Muestre los valores de las raíces.  Use tipos de datos **double**. Considere en el siguiente formato:
 
 ```
-Raíz 1: 
+$ ./raices 
+2 5 -9
+Raíz 1: 2.4244
+Raíz 2: -7.4244
+
+$ ./raices 
+2 5 -9
+Raíz 1: 1.2122
+Raíz 2: -3.7122
+```
+
+
+* **P07.** Suponga dos puntos sobre un plano cartesiano. Calcule la distancia entre dos puntos, dados como datos de entrada las coordenadas de los puntos en valores reales. Use tipo de dato **double** para todas las operaciones.
+
+```
+
+k
 ```
