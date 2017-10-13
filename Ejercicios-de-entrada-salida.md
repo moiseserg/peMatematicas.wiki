@@ -45,3 +45,32 @@ $ ./OperadoresBits
 0 0 1 1 1 1 1 0 0 1 0
 ```
 
+
+* **P03.** Escriba un programa que lea un número entero positivo, deberá imprimir los dígitos en orden inverso dejando un espacio entre cada uno. Imprima 8 dígitos para cada número, por lo que deberá considerar los 0 a la izquierda en caso de que el número leído sea de menos de 8 dígitos. Para este problema use divisiones enteras y módulos.
+
+```
+$ ./numeroInvertir
+127
+0 0 0 0 0 7 2 1
+
+$ ./numeroInvertir
+87654321
+1 2 3 4 5 6 7 8
+
+$ ./numeroInvertir
+4569
+9 6 5 4 0 0 0 0
+```
+
+
+* **P04.** Escriba un programa que lea un número entero positivo de 32 bits en hexadecimal (**%x**). Use operadores a nivel de bits y máscaras para mostrar los dígitos por separado. Imprima siempre los 8 dígitos en hexadecimal.
+
+
+```
+$ ./numeroHexa
+0xabc123
+0 0 a b c 1 2 3
+
+0x12de
+0 0 0 0 1 2 d e 
+```
