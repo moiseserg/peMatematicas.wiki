@@ -2,7 +2,7 @@
 
 * **P01.** Escribir un programa que muestre la tabla de multiplicar de cualquier número entero n ingresado. Es importante que los números aparezcan alineados.
 
-* [tabla de multiplicar - OmegaUp](https://omegaup.com/arena/problem/raices-p2/#problems)
+* [tabla de multiplicar - OmegaUp](https://omegaup.com/arena/problem/Tabla-multiplicar/#problems)
 
 ```
 $ ./tabla 
