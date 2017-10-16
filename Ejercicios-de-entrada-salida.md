@@ -134,7 +134,7 @@ Area  :     0.4330
 
 
 
-* **P07.** Escriba un programa que lea 3 valores reales (**a**, **b**, **c**)correspondientes a los coeficientes de la ecuación ** ax<sup>2</sup> + bx + c **. Suponga únicamente casos en que las raíces son reales y diferentes. Muestre los valores de las raíces.  Use tipos de datos **double**. Considere en el siguiente formato:
+* **P07.** Escriba un programa que lea 3 valores reales (**a**, **b**, **c**)correspondientes a los coeficientes de la ecuación **ax<sup>2</sup> + bx + c**. Suponga únicamente casos en que las raíces son reales y diferentes. Muestre los valores de las raíces.  Use tipos de datos **double**. Considere en el siguiente formato:
 
 ```
 $ ./raices 
@@ -166,4 +166,20 @@ Punto 1: (  125.6600,   966.3300)
 Punto 2: (   12.3300, -9633.9000)
 Distancia: 10600.8358
 
+```
+
+* **P09.** Escribe un programa que lea la hora actual en formato hora:minutos:segundos e imprima la hora que será después de pasado un segundo.  Use módulos para resolver este problema para no tener que usar condiciones.
+[Reloj (Omega Up)](https://omegaup.com/arena/problem/Reloj#problems)
+```
+$ ./reloj
+22:15:32
+22:15:33
+
+$ ./reloj
+03:05:59
+03:06:00
+
+$ ./reloj
+23:59:59
+00:00:00
 ```
