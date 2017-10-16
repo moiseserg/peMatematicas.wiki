@@ -139,7 +139,7 @@ Area  :     0.4330
 * **P07.** Escriba un programa que lea 3 valores reales (**a**, **b**, **c**)correspondientes a los coeficientes de la ecuación **ax<sup>2</sup> + bx + c**. Suponga únicamente casos en que las raíces son reales y diferentes. Muestre los valores de las raíces.  Use tipos de datos **double**. Considere en el siguiente formato:
 
 * [Raíces (OmegaUp) - Usar operador ternario](https://omegaup.com/arena/problem/Raices#problems)
-
+* [Raíces de un polinomio de segundo grado](https://omegaup.com/arena/problem/raices-p2/#problems)
 
 ```
 $ ./raices 
