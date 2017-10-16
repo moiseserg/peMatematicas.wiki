@@ -2,6 +2,8 @@
 
 * **P01.** Escribir un programa que muestre la tabla de multiplicar de cualquier número entero n ingresado. Es importante que los números aparezcan alineados.
 
+* [tabla de multiplicar - OmegaUp](https://omegaup.com/arena/problem/raices-p2/#problems)
+
 ```
 $ ./tabla 
 125
@@ -135,6 +137,9 @@ Area  :     0.4330
 
 
 * **P07.** Escriba un programa que lea 3 valores reales (**a**, **b**, **c**)correspondientes a los coeficientes de la ecuación **ax<sup>2</sup> + bx + c**. Suponga únicamente casos en que las raíces son reales y diferentes. Muestre los valores de las raíces.  Use tipos de datos **double**. Considere en el siguiente formato:
+
+* [Raíces (OmegaUp) - Usar operador ternario](https://omegaup.com/arena/problem/Raices#problems)
+
 
 ```
 $ ./raices 
