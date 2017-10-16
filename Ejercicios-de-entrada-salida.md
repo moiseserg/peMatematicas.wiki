@@ -99,7 +99,7 @@ Hexadecimal   40
 ```
 
 
-* **P06.** Escriba un programa que lea 3 valores reales positivos correspondientes a los lados de un triángulo. deberá calcular e imprimir el área del triángulo. Suponga que los lados siempre son válidos. Use el tipo de dato **double**.
+* **P06.** Escriba un programa que lea 3 valores reales positivos correspondientes a los lados de un triángulo. deberá calcular e imprimir el área del triángulo. Suponga que los lados siempre son válidos. Use el tipo de dato **double**. [Area de un triángulo (OmegaUp)](https://omegaup.com/arena/problem/area-triangulo-inout#problems)
 
 ![area triangulo ](https://github.com/moiseserg/peUTM/blob/master/images/areaTriangulo.png)
 
@@ -169,7 +169,7 @@ Distancia: 10600.8358
 ```
 
 * **P09.** Escribe un programa que lea la hora actual en formato hora:minutos:segundos e imprima la hora que será después de pasado un segundo.  Use módulos para resolver este problema para no tener que usar condiciones.
-[Reloj (Omega Up)](https://omegaup.com/arena/problem/Reloj#problems)
+[Reloj (OmegaUp)](https://omegaup.com/arena/problem/Reloj#problems)
 ```
 $ ./reloj
 22:15:32
