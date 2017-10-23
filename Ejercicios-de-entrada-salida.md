@@ -188,3 +188,13 @@ $ ./reloj
 23:59:59
 00:00:00
 ```
+
+* **P10.** Escribe un programa que lea la hora actual en formato **hora:minutos** e imprima el ángulo entre las manecillas del reloj.
+
+| Entrada de ejemplo| Salida para el ejemplo  |
+| -------- | ------- |
+|12:00 | 0.000 |
+|9:00 | 90.000 |
+|3:19 | 14.500 |
+|12:46 | 107.000 |
+
