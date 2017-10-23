@@ -191,6 +191,8 @@ $ ./reloj
 
 * **P10.** Escribe un programa que lea la hora actual en formato **hora:minutos** e imprima el ángulo entre las manecillas del reloj.
 
+[Manecillas del reloj](https://omegaup.com/arena/problem/manecillas-reloj/#problems)
+
 | Entrada de ejemplo| Salida para el ejemplo  |
 | -------- | ------- |
 |12:00 | 0.000 |
